@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 1170px;
+    text-align: center;
+    margin-top: 75px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.answers {
+    margin-bottom: 50px;
+}
+
+.answers-title {
+    font-weight: 700;
+    font-size: 36px;
+    margin-bottom: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.answers-title-strip  {
+    background-color: #34675C;
+    width: 40px;
+    height: 5px;
+    margin-right: 15px;
+}
+
+.answers-body {
+    display: grid;
+    grid-gap: 10px;
+}
+
+.answers-wrapper {
+
+}
+
+.section-body-item {
+    cursor: pointer;
+    display: flex;
+    width: 100%;
+    position: relative;
+}
+
+.section-body-item-strip {
+    width: 10px;
+    height: 103px;
+    background: #34675C;
+}
+
+.section-body-item-content {
+    padding: 40px 102px 40px 90px;
+    border: 1px solid #CBCBCB;
+    border-left: 0;
+    width: 100%;
+    text-align: start;
+}
+
+.section-body-item-content-title {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.section-body-item-content-description {
+    color: #434343;
+    font-size: 16px;
+    line-height: 26px;
+    font-weight: 400;
+    overflow: hidden;
+    max-height: 0;
+}
+
+.opened .section-body-item-content-description {
+    max-height: 1000px;
+    border: 1px solid #CBCBCB;
+    padding: 22px 100px;
+    margin-top: 10px;
+}
+
+.content-opener {
+    position: absolute;
+    top: 50px;
+    right: 103px;
+    width: 21px;
+    height: 4px;
+    background: #636363;
+}
+
+.content-opener::before {
+    content: '';
+    position: absolute;
+    width: 21px;
+    height: 4px;
+    background: #636363;
+    transform: rotate(90deg);
+}
+
+.opened .content-opener::before {
+    width: 0;
+    height: 0;
+}
+
+.section-button {
+    display: flex;
+    justify-content: center;
+}
+
+.orange-button {
+    width: 270px;
+    height: 50px;
+    background-color: #F57C00;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    color: #FFFFFF;
+    font-size: 18px;
+    border: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.orange-button-text {
+    margin-right: 10px;
+}

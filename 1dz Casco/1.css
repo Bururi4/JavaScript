@@ -1,0 +1,161 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 1170px;
+    text-align: center;
+    margin-top: 75px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.section {
+    margin-bottom: 100px;
+}
+
+.section-title {
+    font-weight: 600;
+    font-size: 36px;
+    margin-bottom: 100px;
+}
+
+.section-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 30px;
+    margin-bottom: 50px;
+}
+
+.section-body-cell {
+    padding: 50px 30px;
+    background-color: #F5F5F6;
+    text-align: start;
+    font-weight: 400;
+}
+
+.section-body-cell-header {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.section-body-cell-description {
+    color: #434343;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.section-button {
+}
+
+.yellow-button {
+    font-family: 'Roboto', sans-serif;
+    width: 270px;
+    height: 50px;
+    background-color: #FFDD2D;
+    border-radius: 25px;
+    border: 0;
+    font-weight: 400;
+    font-size: 18px;
+    color: #525252;
+}
+
+.answers {
+    margin-bottom: 50px;
+}
+
+.answers-wrapper {
+    display: grid;
+    grid-gap: 10px;
+}
+
+.section-body-item {
+    cursor: pointer;
+    display: flex;
+    width: 100%;
+    position: relative;
+}
+
+.section-body-item-number {
+    width: 70px !important;
+    min-height: 70px;
+    background: #FFDD2D;
+    font-weight: 500;
+    font-size: 36px;
+    display: grid;
+    place-content: center;
+    color: white;
+}
+
+.number {
+    padding: 7px 25px;
+}
+
+.num-answer {
+    display: none;
+    transform: rotate(-90deg);
+}
+
+.opened .num-answer {
+    display: block;
+}
+
+.opened .number {
+    display: none;
+}
+
+.section-body-item-content {
+    padding: 24px 70px 24px 30px;
+    border: 1px solid #E4E4E4;
+    border-left: 0;
+    width: 100%;
+    text-align: start;
+}
+
+.section-body-item-content-title {
+    font-weight: 400;
+    font-size: 18px;
+
+}
+
+.section-body-item-content-description {
+    color: #434343;
+    font-size: 16px;
+    line-height: 24px;
+    max-height: 0;
+    overflow: hidden;
+}
+
+.opened .section-body-item-content-description {
+    max-height: 1000px;
+    margin-top: 24px;
+}
+
+.content-opener {
+    position: absolute;
+    top: 35px;
+    right: 71px;
+    width: 21px;
+    height: 2px;
+    background: #636363;
+}
+
+.content-opener::before {
+    content: '';
+    position: absolute;
+    width: 21px;
+    height: 2px;
+    background: #636363;
+    transform: rotate(90deg);
+}
+
+.opened .content-opener::before {
+    width: 0;
+    height: 0;
+}
